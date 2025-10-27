@@ -1,0 +1,22 @@
+{
+  "timeline": [
+    {
+      "year": "2020-2025",
+      "position": "Eğitim Müdürü",
+      "company": "ABC Koleji",
+      "description": "Okul yönetimi ve eğitim programları geliştirme."
+    },
+    {
+      "year": "2015-2020",
+      "position": "Akademik Koordinatör",
+      "company": "XYZ Eğitim Kurumları",
+      "description": "Akademik süreçleri yönetme ve kalite kontrol."
+    },
+    {
+      "year": "2010-2015",
+      "position": "Öğretmen",
+      "company": "DEF Okulları",
+      "description": "Matematik ve fen dersleri öğretmenliği."
+    }
+  ]
+}

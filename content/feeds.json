@@ -1,0 +1,20 @@
+{
+  "instagram": {
+    "title": "Güne bir farkındalıkla başla 🌿",
+    "url": "https://www.instagram.com/reel/...",
+    "thumbnail": "/posts/ig-last.jpg",
+    "date": "2025-10-10"
+  },
+  "youtube": {
+    "title": "Motivasyonun Bilimi",
+    "url": "https://youtube.com/watch?v=...",
+    "thumbnail": "/posts/yt-last.jpg",
+    "date": "2025-10-12"
+  },
+  "tiktok": {
+    "title": "1 Dakikalık Farkındalık Testi",
+    "url": "https://tiktok.com/@dnotdaily/video/...",
+    "thumbnail": "/posts/tt-last.jpg",
+    "date": "2025-10-14"
+  }
+}
